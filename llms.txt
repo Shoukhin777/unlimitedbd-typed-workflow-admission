@@ -1,0 +1,11 @@
+# Typed Workflow Admission
+
+> Validate named workflow requests against declarative field types, bounded input and portable inbox filenames.
+
+- README.md: interface and limitations
+- core.py: pure evaluation function
+- example.json: synthetic input
+- cases.json: contract fixtures
+- test_core.py: local tests
+
+No execution or publication authority is granted. Does not authorize or execute workflows. A filename check is not filesystem containment; callers must enforce that separately.

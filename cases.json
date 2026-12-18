@@ -1,0 +1,141 @@
+[
+  [
+    {
+      "schemas": {
+        "doc": {
+          "file": {
+            "kind": "filename"
+          }
+        }
+      },
+      "workflow": "doc",
+      "params": {
+        "file": "report.pdf"
+      },
+      "request_id": "job-1"
+    },
+    {
+      "admitted": true,
+      "workflow": "doc"
+    }
+  ],
+  [
+    {
+      "schemas": {
+        "doc": {
+          "file": {
+            "kind": "filename"
+          }
+        }
+      },
+      "workflow": "doc",
+      "params": {
+        "file": "../report"
+      },
+      "request_id": "job-1"
+    },
+    null
+  ],
+  [
+    {
+      "schemas": {
+        "doc": {
+          "file": {
+            "kind": "filename"
+          }
+        }
+      },
+      "workflow": "doc",
+      "params": {
+        "file": "CON.txt"
+      },
+      "request_id": "job-1"
+    },
+    null
+  ],
+  [
+    {
+      "schemas": {
+        "doc": {
+          "file": {
+            "kind": "filename"
+          }
+        }
+      },
+      "workflow": "doc",
+      "params": {
+        "file": "a",
+        "extra": 1
+      },
+      "request_id": "job-1"
+    },
+    null
+  ],
+  [
+    {
+      "schemas": {
+        "task": {
+          "name": {
+            "kind": "enum",
+            "choices": [
+              "scan"
+            ]
+          }
+        }
+      },
+      "workflow": "task",
+      "params": {
+        "name": "delete"
+      },
+      "request_id": "job-1"
+    },
+    null
+  ],
+  [
+    {
+      "schemas": {
+        "task": {
+          "n": {
+            "kind": "integer"
+          }
+        }
+      },
+      "workflow": "task",
+      "params": {
+        "n": true
+      },
+      "request_id": "job-1"
+    },
+    null
+  ],
+  [
+    {
+      "schemas": {
+        "task": {
+          "n": {
+            "kind": "integer"
+          }
+        }
+      },
+      "workflow": "task",
+      "params": {
+        "n": 4
+      },
+      "request_id": "job-1"
+    },
+    {
+      "admitted": true
+    }
+  ],
+  [
+    {
+      "schemas": {
+        "task": {}
+      },
+      "workflow": "unlisted",
+      "params": {},
+      "request_id": "job-1"
+    },
+    null
+  ]
+]

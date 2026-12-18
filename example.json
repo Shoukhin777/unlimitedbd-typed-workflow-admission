@@ -1,0 +1,14 @@
+{
+  "schemas": {
+    "doc": {
+      "file": {
+        "kind": "filename"
+      }
+    }
+  },
+  "workflow": "doc",
+  "params": {
+    "file": "report.pdf"
+  },
+  "request_id": "job-1"
+}
